@@ -261,6 +261,9 @@ def predict(req: PredictRequest) -> dict[str, Any]:
         - 500 si le modèle ne peut pas être chargé,
         - 400 si une erreur survient lors de la prédiction.
     """
+    if not req.plan_type.strip() or not req.region.strip():
+        raise HTTPException(status_code=422, detail="plan_type and region must not be blank")
+
     try:
         model_name, model = load_model_if_needed()
     except Exception as exc:
