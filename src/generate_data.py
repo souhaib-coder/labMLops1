@@ -19,6 +19,7 @@ Il est pensé comme point de départ pour un lab MLOps :
 - jeu de données contrôlé et reproductible ;
 - logique métier simple mais réaliste ;
 - génération déterministe grâce à une graine pseudo-aléatoire.
+- la graine par défaut 42 reproduit les mêmes lignes à chaque exécution.
 """
 
 
