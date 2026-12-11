@@ -17,3 +17,5 @@ Run the data generation, preparation, training, and evaluation stages with DVC a
     dvc repro
 
 Generated datasets and model artifacts are managed by the pipeline rather than committed directly to Git.
+
+## CI/CD workflow experiment
